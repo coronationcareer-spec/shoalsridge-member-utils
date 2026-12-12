@@ -4,7 +4,7 @@
   "description": "Member data formatting helpers for Shoals Ridge Credit Union.",
   "main": "src/format.js",
   "dependencies": {
-    "lodash": "4.17.15"
+    "lodash": "4.18.1"
   },
   "license": "UNLICENSED"
 }
