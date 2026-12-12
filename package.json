@@ -1,0 +1,10 @@
+{
+  "name": "shoalsridge-member-utils",
+  "version": "1.0.0",
+  "description": "Member data formatting helpers for Shoals Ridge Credit Union.",
+  "main": "src/format.js",
+  "dependencies": {
+    "lodash": "4.17.15"
+  },
+  "license": "UNLICENSED"
+}
